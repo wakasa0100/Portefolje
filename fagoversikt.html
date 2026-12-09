@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fagoversikt — Portefølje</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fag.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Daniella Dvorachuk</h1>
+        <p>Portefølje — VG1 Informasjonsteknologi og medieproduksjon</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="fagoversikt.html">Fagoversikt</a></li>
+            <li><a href="struktur.html">Struktur</a></li>
+            <li><a href="ux.html">Brukaroppleving</a></li>
+        </ul>
+        <button id="tema-knapp" type="button">☾ Mørkt</button>
+    </nav>
+
+    <main>
+
+        <h2>Fagoversikt</h2>
+
+        <p class="ingress">
+            Her er arbeida eg har gjort i faga på VG1. Bruk knappane for å sjå eitt fag om gongen.
+        </p>
+
+        <div class="filter">
+            <button type="button" data-fag="alle" class="valt">Alle</button>
+            <button type="button" data-fag="teknologi">Teknologiforståing</button>
+            <button type="button" data-fag="programmering">Programmering</button>
+            <button type="button" data-fag="produksjon">Produksjon</button>
+            <button type="button" data-fag="yff">Fordjuping</button>
+        </div>
+
+        <h3 data-fag="teknologi">Teknologiforståing</h3>
+
+        <div class="kort med-bilete" data-fag="teknologi">
+            <a href="Img/e-postens-reise.mp4" title="Sjå animasjonen">
+                <img src="Img/e-postens-reise.jpg" alt="Scene frå animasjonen: ein PC spør DNS-serveren kvar gmail.com bur">
+            </a>
+            <div>
+                <h4>Animasjon — E-postens reise</h4>
+                <p>Animasjon om korleis ein e-post reiser gjennom WAN-nettverket: pakkar, ruterar, DNS og e-postserver. Scenene er teikna i Illustrator med kvart element på eige lag, og animerte i After Effects.
+                Trykk på biletet for å sjå animasjonen.</p>
+                <span class="stikkord">Illustrator · After Effects</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="teknologi">
+            <a href="Img/sk-datamaskin.jpg" title="Sjå biletet større">
+                <img src="Img/sk-datamaskin.jpg" alt="Skjermbilete av nettsida med flipkort for CPU, RAM, HDD, SSD og andre komponentar">
+            </a>
+            <div>
+                <h4>Datamaskinens komponentar</h4>
+                <p>Nettside med flipkort over åtte komponentar: CPU, RAM, HDD, SSD, skjermkort, hovudkort, PCI Express og straumforsyning. Korta snur seg i 3D med CSS.</p>
+                <span class="stikkord">HTML · CSS · 3D-transform</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="teknologi">
+            <img src="Img/monogram.jpg" alt="Monogrammet DD som vart animert i vignetten">
+            <div>
+                <h4>Vignett med monogram</h4>
+                <p>Animert vignett med eige monogram, laga i After Effects.</p>
+                <span class="stikkord">After Effects</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="teknologi">
+            <img src="Img/3d-katt.jpg" alt="3D-modell av ein svart katt som ligg, laga i Tinkercad">
+            <div>
+                <h4>3D-modellering</h4>
+                <p>3D-modell av ein katt laga i Tinkercad. Kroppen, hovudet, øyro, labbane og halen er bygde av enkle former som eg har sett saman.</p>
+                <span class="stikkord">Tinkercad · 3D</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="teknologi">
+            <h4>Nettverk</h4>
+            <p>Nettverksbilete og eit interaktivt kart med videoar.</p>
+            <span class="stikkord">Nettverk</span>
+        </div>
+
+        <div class="kort med-bilete" data-fag="teknologi">
+            <a href="Img/tidslinje-internett.jpg" title="Sjå heile tidslinja">
+                <img src="Img/tidslinje-internett.jpg" alt="Tidslinje frå første dampskip i 1807 til World Wide Web i 1989">
+            </a>
+            <div>
+                <h4>Internett</h4>
+                <p>Internett si historie, tidslinjeplakat om utviklinga av internett frå dampskip og telegraf til ARPANET og World Wide Web, spørsmål om WAN-nettverket og ei oppgåve om autentisering.
+                Trykk på biletet for å sjå heile tidslinja.</p>
+                <span class="stikkord">Internett · WAN</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="teknologi">
+            <h4>OBS Studio og fleirkamera</h4>
+            <p>Program spelt inn i OBS Studio, og ei fleirkameraproduksjon.</p>
+            <span class="stikkord">OBS Studio · Video</span>
+        </div>
+
+        <h3 data-fag="programmering">Konseptutvikling og programmering</h3>
+
+        <div class="kort med-bilete" data-fag="programmering">
+            <a href="Img/sk-nettstaden-min.jpg" title="Sjå biletet større">
+                <img src="Img/sk-nettstaden-min.jpg" alt="Skjermbilete av framsida på nettstaden min med meny og overskrift">
+            </a>
+            <div>
+                <h4>Nettstaden min</h4>
+                <p>Eigen nettstad i HTML og CSS med meny, flexbox, media queries, div og class, eigne fontar og to tema som kan byttast med JavaScript.</p>
+                <span class="stikkord">HTML · CSS · JavaScript</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="programmering">
+            <a href="Img/sk-javascript.jpg" title="Sjå biletet større">
+                <img src="Img/sk-javascript.jpg" alt="Skjermbilete av JavaScript-området med meny for alle oppgåvene">
+            </a>
+            <div>
+                <h4>JavaScript-oppgåver</h4>
+                <p>Eige nettområde med knappar som viser og byter tekst, hentar tid og dato, lagrar verdiar i variablar, lagar eit digitalt visittkort og byter bilete.</p>
+                <span class="stikkord">JavaScript · DOM</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="programmering">
+            <a href="Img/sk-interaktiv-historie.jpg" title="Sjå biletet større">
+                <img src="Img/sk-interaktiv-historie.jpg" alt="Skjermbilete av den interaktive historia «Kartet på loftet» på eit gammalt papir">
+            </a>
+            <div>
+                <h4>Interaktiv historie</h4>
+                <p>Gruppeoppgåve på fagdag: ei historie der lesaren vel veg, programmert i JavaScript. Avslutta med evaluering.</p>
+                <span class="stikkord">JavaScript</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="programmering">
+            <h4>Skuleapp i Power Apps</h4>
+            <p>App for skulen, bygd i Power Apps.</p>
+            <span class="stikkord">Power Apps</span>
+        </div>
+
+        <div class="kort med-bilete" data-fag="programmering">
+            <a href="Img/flytskjema3.png" title="Sjå biletet større">
+                <img src="Img/flytskjema3.png" alt="Flytskjema i svart-kvitt som viser korleis sidene i porteføljen heng saman">
+            </a>
+            <div>
+                <h4>Flytskjema i Visio</h4>
+                <p>Plan over korleis sidene i ein nettstad heng saman.</p>
+                <span class="stikkord">Visio</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="programmering">
+            <a href="Img/sk-portefolje.jpg" title="Sjå biletet større">
+                <img src="Img/sk-portefolje.jpg" alt="Skjermbilete av framsida på denne porteføljen">
+            </a>
+            <div>
+                <h4>Denne porteføljen</h4>
+                <p>Nettstaden du er på no: fem sider, eiga CSS-fil per side, filter og lyst/mørkt tema i JavaScript.</p>
+                <span class="stikkord">HTML · CSS · JavaScript</span>
+            </div>
+        </div>
+
+        <h3 data-fag="produksjon">Produksjon og historieforteljing</h3>
+
+        <div class="kort" data-fag="produksjon">
+            <h4>Kortfilm — Yuanyan</h4>
+            <p>Kortfilm laga i gruppe, med storyboard, manus på nynorsk, ferdig redigering og rapport.</p>
+            <span class="stikkord">Film · Redigering</span>
+        </div>
+
+        <div class="kort med-bilete" data-fag="produksjon">
+            <a href="Img/bokomslag-heile.jpg" title="Sjå heile omslaget">
+                <img src="Img/bokomslag.jpg" alt="Framsida av bokomslaget til The Mentalist">
+            </a>
+            <div>
+                <h4>Bokomslag — The Mentalist</h4>
+                <p>Nytt bokomslag til The Mentalist med framside, rygg, bakside og to klaffar.
+                Forlagslogoen Teskeia på ryggen og baksida har eg teikna i Illustrator.
+                Trykk på biletet for å sjå heile omslaget.</p>
+                <span class="stikkord">Photoshop · InDesign · Illustrator</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="produksjon">
+            <h4>Plakatar</h4>
+            <p>OL-plakat bygd på komposisjonsprinsipp, og fargeplakat med refleksjonsnotat.</p>
+            <span class="stikkord">Komposisjon · Farge</span>
+        </div>
+
+        <div class="kort" data-fag="produksjon">
+            <h4>Kommunikasjon og teikn</h4>
+            <p>Personleg kommunikasjon og massekommunikasjon, døme på asymmetri og døme på ulike teikn.</p>
+            <span class="stikkord">Teori</span>
+        </div>
+
+        <div class="kort" data-fag="produksjon">
+            <h4>Gateintervju</h4>
+            <p>Intervju filma med videokamera, om det amerikanske valet.</p>
+            <span class="stikkord">Video · Intervju</span>
+        </div>
+
+        <h3 data-fag="yff">Yrkesfagleg fordjuping</h3>
+
+        <div class="kort med-bilete" data-fag="yff">
+            <img src="Img/kaffekjellaren.jpg" alt="Logo for Kaffekjellaren: ei kaffibønne som segl på ein båt over bølgjer">
+            <div>
+                <h4>Grafisk profil — Kaffekjellaren</h4>
+                <p>Moodboard, logo og profilmanual for ein tenkt kaffibar. Logoen viser ei kaffibønne
+                som segl på ein båt, i fargevarianten «Natt på kaien».</p>
+                <span class="stikkord">Illustrator · InDesign</span>
+            </div>
+        </div>
+
+        <div class="kort med-bilete" data-fag="yff">
+            <a href="Img/profilmanual.jpg" title="Sjå framsida av profilmanualen">
+                <img src="Img/moodboard.jpg" alt="Moodboard for Kaffekjellaren med bilete av hav, kaffi og tauverk, og fargepaletten">
+            </a>
+            <div>
+                <h4>Moodboard og profilmanual — Kaffekjellaren</h4>
+                <p>Moodboard med stemning, bilete og fargepalett, og ein profilmanual som viser korleis logo, fargar og skrift skal brukast.
+                Trykk på biletet for å sjå profilmanualen.</p>
+                <span class="stikkord">Photoshop · InDesign</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="yff">
+            <h4>Nikon-logo</h4>
+            <p>Nikon-logoen teikna i Illustrator.</p>
+            <span class="stikkord">Illustrator</span>
+        </div>
+
+        <div class="kort" data-fag="yff">
+            <h4>Illustrator-øvingar</h4>
+            <p>Blomst, paraply og sjakkbrett.</p>
+            <span class="stikkord">Illustrator</span>
+        </div>
+
+        <div class="kort med-bilete" data-fag="yff">
+            <img src="Img/monogram.jpg" alt="Fire variantar av monogrammet DD i svart, turkis og mørkeblått">
+            <div>
+                <h4>Monogram</h4>
+                <p>Eige monogram av initialane mine, DD, i fleire variantar og fargar.
+                Monogrammet vart seinare animert i After Effects.</p>
+                <span class="stikkord">Illustrator · After Effects</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="yff">
+            <h4>Fotografi</h4>
+            <p>Den perfekte symmetrien, dobbeleksponert bilete, ulike vinklar og utsnitt, klonebilete og fotomontasje i Photoshop.</p>
+            <span class="stikkord">Foto · Photoshop</span>
+        </div>
+
+        <div class="kort med-bilete" data-fag="yff">
+            <a href="Img/kalender-2027.pdf" title="Sjå heile kalenderen">
+                <img src="Img/kalender-2027.jpg" alt="Framsida av kalenderen 2027 med Stord vidaregåande skule i kveldslys">
+            </a>
+            <div>
+                <h4>Kalender 2027 — Livet på skulen</h4>
+                <p>Kalender med eigne foto frå skulen, eitt bilete for kvar månad, sett opp i InDesign.
+                Trykk på biletet for å sjå heile kalenderen.</p>
+                <span class="stikkord">Foto · InDesign</span>
+            </div>
+        </div>
+
+        <div class="kort" data-fag="yff">
+            <h4>Journalistikk</h4>
+            <p>Journalistisk oppgåve.</p>
+            <span class="stikkord">Journalistikk</span>
+        </div>
+
+        <div class="kort" data-fag="yff">
+            <h4>CV og vegen vidare</h4>
+            <p>Ny versjon av CV-en min, og eit kart over moglegheiter innan IT og media.</p>
+            <span class="stikkord">Karriere</span>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Daniella Dvorachuk — Stord vidaregåande skule — 2026/2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

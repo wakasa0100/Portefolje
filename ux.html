@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brukaroppleving — Portefølje</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ux.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Daniella Dvorachuk</h1>
+        <p>Portefølje — VG1 Informasjonsteknologi og medieproduksjon</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="fagoversikt.html">Fagoversikt</a></li>
+            <li><a href="struktur.html">Struktur</a></li>
+            <li><a href="ux.html">Brukaroppleving</a></li>
+        </ul>
+        <button id="tema-knapp" type="button">☾ Mørkt</button>
+    </nav>
+
+    <main>
+
+        <h2>Brukaroppleving</h2>
+
+        <p class="ingress">
+            Ei god nettside er ikkje berre pen — ein skal finne fram utan å tenkje over det.
+            Her er det eg har gjort for at nettstaden skal vere god å bruke.
+        </p>
+
+        <h3>Lik meny på alle sider</h3>
+
+        <p>
+            Menyen ligg same stad på kvar side, med dei same namna i same rekkjefølgje.
+            Sida ein er på, blir markert, så ein alltid veit kvar ein er.
+        </p>
+
+        <h3>Vestleg leseretning</h3>
+
+        <p>
+            Innhaldet er bygd opp slik vi les: frå venstre mot høgre og ovanfrå og ned.
+            Det viktigaste står øvst, og teksten har ei linjelengd på rundt 66 teikn,
+            som er behageleg å lese.
+        </p>
+
+        <h3>Konsekvent design</h3>
+
+        <p>
+            Same fargar, same fontar og same avstandar på alle sider. Overskrifter er i
+            Shippori Mincho og brødtekst i Inter — to fontar, ikkje fleire, så sidene heng saman.
+        </p>
+
+        <h3>Kontrast og lesbarheit</h3>
+
+        <p>
+            Mørk tekst på lys bakgrunn, og lys tekst på mørk. Knappar og lenker endrar
+            utsjånad når ein held musepeikaren over dei, så det er tydeleg kva som kan klikkast.
+        </p>
+
+        <h3>Lyst og mørkt tema</h3>
+
+        <p>
+            Knappen øvst til høgre byter mellom lyst og mørkt tema. Valet blir hugsa til
+            neste gong, så ein slepp å velje på nytt. I det mørke temaet er overskriftene
+            lyserosa og brødteksten nesten kvit, så kontrasten er like god som i det lyse.
+        </p>
+
+        <h3>Rørsle som ikkje forstyrrar</h3>
+
+        <p>
+            Kronblad fell sakte over sida, og korta glir inn når ein scrollar ned til dei.
+            Animasjonane er rolege og ligg bak innhaldet, så dei ikkje tek merksemda frå teksten.
+            Har brukaren slått på «redusert rørsle» i operativsystemet, blir alle animasjonane
+            slått av.
+        </p>
+
+        <h3>Fargepalett</h3>
+
+        <p>
+            Fargane på sida er ein palett med fem fargar: mørkeblått, rosa, lys krem,
+            gull og nesten svart. Paletten er sett saman og sjekka på
+            <a href="https://coolors.co/27405e-e59ab0-fdf8f4-a8823c-2b2320">Coolors</a>,
+            ei nettside for fargepalettar.
+        </p>
+
+        <div class="palett">
+            <div class="farge" style="background-color: #27405e;"><span>#27405e</span></div>
+            <div class="farge" style="background-color: #e59ab0;"><span>#e59ab0</span></div>
+            <div class="farge lys" style="background-color: #fdf8f4;"><span>#fdf8f4</span></div>
+            <div class="farge" style="background-color: #a8823c;"><span>#a8823c</span></div>
+            <div class="farge" style="background-color: #2b2320;"><span>#2b2320</span></div>
+        </div>
+
+        <h3>Eige stilark for kvar side</h3>
+
+        <p>
+            Alle sidene brukar det felles stilarket style.css, og i tillegg har kvar side
+            sitt eige stilark: cv.css, fag.css, struktur.css, ux.css og forside.css.
+            CV-sida har ein annan meny med
+            strek under lenkene i staden for knappar.
+        </p>
+
+        <h3>Fungerer på mobil</h3>
+
+        <p>
+            Sidene har ein media query som gjer at menyen legg seg under kvarandre og
+            teksten blir mindre på små skjermar.
+        </p>
+
+        <h3>Universell utforming</h3>
+
+        <p>
+            Alle bilete har alt-tekst, og sidene brukar &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;
+            og &lt;footer&gt;. Det gjer at skjermlesarar forstår korleis sida er bygd opp.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>Daniella Dvorachuk — Stord vidaregåande skule — 2026/2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+/* Struktur — eigen stil for flytskjemaet */
+
+figure {
+    margin: 0;
+    background-color: var(--flate);
+    border: 1px solid var(--linje);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+figcaption {
+    margin-top: 14px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dempa);
+}

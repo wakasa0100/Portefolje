@@ -1,0 +1,52 @@
+/* Fagoversikt — eigen stil med filterknappar */
+
+.filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0 10px 0;
+}
+
+.filter button {
+    padding: 10px 18px;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--overskrift);
+    background-color: var(--flate);
+    border: 1px solid var(--linje);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.filter button:hover,
+.filter button:focus-visible,
+.filter button.valt {
+    background-color: var(--knapp-bg);
+    color: var(--knapp-tekst);
+    border-color: var(--knapp-bg);
+}
+
+/* kort med bilete av arbeidet */
+
+.med-bilete {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.med-bilete img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+@media screen and (max-width: 600px) {
+    .med-bilete {
+        grid-template-columns: 1fr;
+    }
+}
